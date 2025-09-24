@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "cry-Care",
+    "slug": "cry-care",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/crycarelogo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/crycarelogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.afaqmalik4857.cryCare"
+    },
+    "web": {
+      "favicon": "./assets/crycarelogo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9ecf421a-e2ac-4b42-a457-623780561c2e"
+      }
+    },
+    "owner": "afaqmalik4857",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/9ecf421a-e2ac-4b42-a457-623780561c2e"
+    }
+  }
+}
